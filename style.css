@@ -1,0 +1,405 @@
+/* 
+a.logo {
+    font-size: 50px;
+    color: crimson;
+}
+
+img {
+    width: 100px;
+}
+
+span {
+    color: crimson;
+}
+
+i.fa-youtube {
+    
+    color: red;
+}
+
+i {
+    font-size: 150px;
+    color: black;
+    background-color: pink;
+    border-radius: 50%;
+}
+
+
+.fa-steam {
+    background-color: linear-gradient(deg, #161d28 0%, #1e78a3 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fa-steam {
+	background: linear-gradient(160deg,rgba(13, 21, 30, 1) 0%, rgba(20, 122, 170, 1) 100%);
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+
+             */
+
+            
+img {
+    /* margin-top: 300px; */
+    /* width: 200px;  */
+    /* height: 400px; */
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+  font-family: Lalafont; 
+  src: url(fonts.ttf); 
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+    text-decoration: none;
+
+    font-family: "Lalafont", "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    /* letter-spacing: 0.2rem; */
+}
+
+*::selection {
+    background-color: #ffe533;
+    color: #32155a;
+
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    /* background: linear-gradient(to bottom left, #090909, #11081d, #211038, #32155a); */
+    
+    color: white;
+    width: 100%;
+    /* min-height: 100vh; */
+    overflow-x: hidden;
+}
+
+
+header {
+    /* background-color: salmon; */
+    /* margin-top: 20px; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 3rem 9% 1rem 9%;
+
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    /* height: 50vh; */
+
+    z-index: 100;
+
+     background: linear-gradient(to bottom, #090909aa, #09090930, #00000000);
+}
+
+
+
+a.logo {
+    font-size: 3rem;
+    color: #ffe533;
+    font-weight: 800;
+    cursor: pointer;
+    border: 1px solid transparent;
+    /* border-right: 5px solid transparent; */
+    padding: 0.5rem 1.5rem;
+    transition: 1.3s ease;
+    font-size: 4rem;
+    letter-spacing: 0.2rem;
+}
+
+a.logo:hover {
+    /* border-top: 5px solid #ffe533; */
+    border: 1px solid white;
+    border-radius: 20px;
+    color: white;
+        filter: drop-shadow(0px 0px 25px #ffe533)
+
+     
+}
+
+/* a.logo:before {
+    content: "Aiko's ";
+    color: transparent;
+    transition:  1s ease;
+}
+
+a.logo:hover:before {
+    color: #ffe533;
+    filter: drop-shadow(0px 0px 5px #ffe533)
+} */
+
+
+
+
+
+
+
+a.logo:after {
+    content: ' LAND';
+    color: transparent;
+    transition: 2.5s ease;
+    filter: drop-shadow(0px 0px 25px #ffe533)
+    
+}
+
+a.logo:hover:after {
+    content: ' LAND';
+    color: #ffe533;
+    filter: drop-shadow(0px 0px 25px #ffe533)
+}
+
+nav {
+    /* background-color: white; */
+    padding: 2rem;
+   
+
+}
+
+
+nav a {
+    font-size: 2.2rem;
+    color: white;
+    margin-left: 2rem;
+    font-weight: 200;
+    border: 1px solid transparent;
+    transition: 1s ease;
+    padding: 0.5rem 1.5rem;
+
+}
+
+/* nav a:hover {
+    filter: drop-shadow(10px 10px 55px #ffe533);
+    box-shadow: 10px 10px 10px 20px #ffe533;
+} */
+
+nav a:hover, nav a.active {
+    color: #ffe533;
+    border: 1px solid #ffe533;
+    border-radius: 12px; 
+    filter: drop-shadow(0px 0px 25px #ffe533)
+}
+
+nav a.active {
+     border: 1px solid #ffe533;
+}
+
+section {
+    /* background-color: white; */
+    /* min-height: 100vh; */
+    padding: 13rem 9% 10rem 9%;
+    min-height: 100vh;
+
+     background: linear-gradient(to bottom left, #090909, #11081d, #211038, #32155a);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+
+.home-content {
+    max-width: 30vw;
+    
+}
+
+
+.home-img {
+    position: relative;
+    /* background-color: red; */
+    /* padding: 2rem; */
+    
+    /* width: 42vw; */
+   overflow: hidden;
+   
+    
+    
+    min-height: 10vh;
+    border-radius: 100px;
+    transition: 0.5s linear;
+    /* box-shadow: 5px 5px 10px 0px #090909; */
+    padding: 1rem 1.4rem;
+    border: 1px solid transparent;
+    
+}
+
+.home-img img {
+    position: relative;
+    width: 100%;
+    
+    max-height: 75rem;
+    max-width:100%;
+    margin: 0;
+    padding: 0;
+    display:block; 
+    border-radius: 100px;
+    
+    
+    
+    
+    /* filter: grayscale(100%); */
+    transition: 0.3s linear;
+    /* transform: translateY(1rem); */
+    box-shadow: 0px 0px 10px 0px #090909;
+
+    
+    
+}
+
+.home-img:hover {
+    /* box-shadow: 5px 5px 10px 0px #190124; */
+    /* box-shadow: 0 5px 20px 0 #5833ffaa; */
+    /* box-shadow: 10px 10px 20px 5px #090909; */
+    border: 1px solid #ffe533;
+    filter: drop-shadow(0px 0px 45px #ffe53322);
+    
+}
+
+
+
+
+.home .home-content h1 {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    align-te
+}
+
+span {
+    color: #ffe533;
+}
+
+.home .home-content h3 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    
+}
+
+.home .home-content p {
+    font-size: 1.6rem;
+    text-align: justify;
+}
+
+
+
+
+.social-icons {
+        display: flex;
+    justify-content: center;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+    color: #ffe533;
+    margin: 7rem 2.5rem 3rem 0;
+    border: 0.05rem dashed #ffe533;
+    border-radius: 50%;
+    transition: 0.7s ease;
+}
+
+.social-icons a:hover {
+    background-color: #ffe533;
+    color: #32155a;
+    transform: scale(1.3) translateY(-1.1rem);
+    box-shadow: 0 0 25px #ffe533;
+}
+
+
+div.btn-container {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+a.btn {
+    font-size: 1.8rem;
+    color: #ffe533;
+    border: 0.1rem solid #ffe533;
+    padding: 1rem 2.8rem;
+    border-radius: 4rem;
+    font-weight: 900;
+    letter-spacing: 0.3rem;
+    transition: 0.5s ease;
+
+
+}
+
+
+a.btn:hover {
+    background-color: #ffe533;
+    color:#32155a;
+    box-shadow: 0 0 25px #ffe533;
+}
+
+
+h3 span::before {
+    content: "сумерки";
+    color: #ffe533;
+    animation: words 20s infinite;
+    
+}
+
+@keyframes words {
+    0%, 20% {
+        content: "Tv-Shows";
+    }
+    21%, 40% {
+        content: "Web-DEsign"
+    }
+    41%, 60% {
+        content: "Python"
+    }
+    61%, 80% {
+        content: "Music"
+    }
+    81%, 100% {
+        content: "Dancing"
+    }
+}
+
+h3 span {
+    position: relative;
+    font-size: 3.5rem;
+}
+
+h3 span::after {
+    content: "";
+    width: 0rem;
+    height: 3.5rem;
+    background-color: #090909;
+    border-left: 2px solid #ffe533;
+    animation: cursor 0.6s infinite;
+    position: absolute;
+    right: -0.3rem;
+    top: -0.2rem;
+}
+
+@keyframes cursor {
+    to {
+        border-left: 2px solid #190831;
+    }
+}
