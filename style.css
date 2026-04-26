@@ -313,6 +313,8 @@ span {
     background-color: transparent;
     width: 4rem;
     height: 4rem;
+    min-width: 4rem;
+    min-height: 4rem;
     font-size: 2rem;
     color: #ffe533;
     margin: 7rem 2.5rem 3rem 0;
